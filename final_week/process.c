@@ -1,9 +1,13 @@
 #include <stdio.h>
 #include <unistd.h>
+#include <sys/wait.h>
 #include <stdlib.h>
+
 
 int main(int argc, char *argv[])
 {
+  
+  
   // Executing ls 
   printf("Executing ls next...\n");
 
@@ -18,4 +22,7 @@ int main(int argc, char *argv[])
   perror("execvp() failed");
   return -1;
 
+
+  return EXIT_SUCCESS;
 }
+
