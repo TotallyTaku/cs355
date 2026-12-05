@@ -1,0 +1,2 @@
+Terminal info: 
+laptop terminal size: at max screen 156x41
