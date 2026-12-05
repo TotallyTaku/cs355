@@ -5,7 +5,7 @@ terminal_control: terminal_control.c
 
 myfind: myfind.c 
 	gcc myfind.c -o myfind 
-	./myfind 
+	./myfind Makefile 
 
 clean:
 	rm terminal_control
